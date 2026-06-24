@@ -1,4 +1,4 @@
-# 🧠 GitHub Wrapped
+# 🧠 GitHub Wrapped v 1.4.6
 
 > A Spotify Wrapped–style experience for developers.
 
