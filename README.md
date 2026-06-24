@@ -54,18 +54,13 @@ We wanted to make GitHub profiles more:
 
 ---
 
-## 🔥 Future Improvements
-
-- 📊 GitHub contribution heatmap
-- 🧠 AI personality roast engine
-- 📸 Shareable image cards
-- 🏆 Global developer leaderboard
-- 🎬 Animated “Wrapped slides” experience
-
----
 
 ## 🚀 How to run locally
 
 ```bash
 npm install
 npm run dev
+
+---
+
+🐞 If you find any bugs, please tell me.
