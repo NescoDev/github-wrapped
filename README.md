@@ -1,4 +1,5 @@
 # 🧠 GitHub Wrapped v 1.4.6
+--- 🐞 If you find any bugs, please tell me.
 
 > A Spotify Wrapped–style experience for developers.
 
@@ -60,7 +61,3 @@ We wanted to make GitHub profiles more:
 ```bash
 npm install
 npm run dev
-
----
-
-🐞 If you find any bugs, please tell me.
